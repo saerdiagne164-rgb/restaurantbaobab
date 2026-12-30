@@ -3,8 +3,8 @@
    Toutes les valeurs « À REMPLACER » sont provisoires.
    ============================================================ */
 const CONFIG = {
-  nom: "NIAM-NIAM",
-  slogan: "NIAM-NIAM, le plaisir de bien manger !",
+  nom: "Le Baobab",
+  slogan: "Le Baobab, le plaisir de bien manger !",
   // Numéro WhatsApp au format international, chiffres uniquement. Ex. : "221771234567"
   whatsapp: "221762539150",
   telephone: "+221 33 888 88 88",

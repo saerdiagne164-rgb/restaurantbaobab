@@ -106,7 +106,7 @@ const pages = {
     $("formProduit").onsubmit = async e => {
       e.preventDefault();
       const liste = getProduits(), id = Number($("pid").value), ancien = liste.find(p => p.id === id);
-      let image = ancien ? ancien.image : "assets/images/logo.png";
+      let image = ancien ? ancien.image : "assets/images/logo-baobab.svg";
       try { if ($("pimg").files[0]) image = await reduireImage($("pimg").files[0]); }
       catch (err) { return toast("Image illisible", "danger"); }
       const p = { id: ancien ? id : Math.max(0, ...liste.map(x => x.id)) + 1, nom: $("pnom").value.trim(), categorie: $("pcat").value,
@@ -199,7 +199,7 @@ else {
     const menu = [["dashboard", "speedometer2", "Tableau de bord"], ["produits", "egg-fried", "Produits"], ["commandes", "receipt", "Commandes"],
       ["reservations", "calendar-check", "Réservations"], ["clients", "people", "Clients"], ["parametres", "gear", "Paramètres"]];
     $("barreAdmin").innerHTML = `<nav class="navbar navbar-expand-lg barre-laterale flex-lg-column align-items-stretch p-3" data-bs-theme="dark" aria-label="Administration">
-      <a class="navbar-brand text-warning" href="dashboard.html">NIAM-NIAM Admin</a>
+      <a class="navbar-brand text-warning" href="dashboard.html">Le Baobab Admin</a>
       <button class="navbar-toggler align-self-end" data-bs-toggle="collapse" data-bs-target="#navAdmin" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse flex-lg-column align-items-stretch flex-grow-0" id="navAdmin"><ul class="nav flex-column">
       ${menu.map(([p, i, t]) => `<li><a class="nav-link${p === PAGE ? " active" : ""}" href="${p}.html"><i class="bi bi-${i} me-2"></i>${t}</a></li>`).join("")}

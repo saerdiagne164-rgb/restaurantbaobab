@@ -1,4 +1,4 @@
-# NIAM-NIAM — site front-end
+# Le Baobab — site front-end
 
 ## Ouvrir le site
 Décompressez le dossier puis ouvrez `index.html` (connexion Internet requise pour Bootstrap, les icônes et les polices).
@@ -10,7 +10,7 @@ Les autres pages du site, y compris l'administration, se trouvent dans `pages/`.
 | WhatsApp, téléphone, e-mail, adresse, horaires, réseaux, frais de livraison | `assets/js/config.js` |
 | Produits et prix (exemples) | `assets/js/data/produits.js` |
 | Actualités (exemples) | `assets/js/data/actualites.js` |
-| Logo | `assets/images/logo.png` |
+| Logo | `assets/images/logo-baobab.svg` |
 | Illustrations provisoires | `assets/images/` |
 | Histoire, avis clients | `pages/about.html`, `index.html` |
 | Mentions légales | `pages/mentions-legales.html` |

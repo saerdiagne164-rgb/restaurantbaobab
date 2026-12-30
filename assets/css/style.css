@@ -1,0 +1,56 @@
+/* ===== Identité NIAM-NIAM ===== */
+:root {
+  --orange: #C2410C; --rouge: #B91C1C; --jaune: #FBBF24; --fond: #FFFBF5; --texte: #1F1A17;
+  --bs-body-bg: var(--fond); --bs-body-color: var(--texte); --bs-body-font-family: "Nunito Sans", system-ui, sans-serif;
+  --bs-link-color-rgb: 194, 65, 12; --bs-link-hover-color-rgb: 185, 28, 28;
+}
+h1, h2, h3, .navbar-brand { font-family: "Baloo 2", system-ui, sans-serif; font-weight: 700; }
+.barre { background: rgba(255, 251, 245, .97); box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.navbar-brand { color: var(--orange); font-size: 1.5rem; }
+.nav-link { font-weight: 600; }
+.navbar .nav-link.active { color: var(--orange); box-shadow: inset 0 -3px var(--jaune); }
+
+.btn { border-radius: 50rem; font-weight: 700; transition: transform .2s, box-shadow .2s, background-color .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-niam { --bs-btn-bg: var(--orange); --bs-btn-border-color: var(--orange); --bs-btn-color: #fff; --bs-btn-hover-bg: var(--rouge); --bs-btn-hover-border-color: var(--rouge); --bs-btn-hover-color: #fff; --bs-btn-active-bg: var(--rouge); --bs-btn-active-color: #fff; --bs-btn-disabled-bg: #8a817c; --bs-btn-disabled-color: #fff; --bs-btn-disabled-border-color: #8a817c; }
+.btn-niam:hover { box-shadow: 0 8px 18px rgba(194,65,12,.3); }
+.filtre { border: 2px solid var(--orange); color: var(--orange); }
+.filtre.actif, .filtre:hover { background: var(--orange); color: #fff; }
+
+.hero { background: linear-gradient(135deg, #FFF1D6, #FFE0C7); padding: 4rem 0; }
+.hero h1 { font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.05; }
+.hero h1 span { color: var(--orange); }
+.hero img { animation: flotter 5s ease-in-out infinite; }
+.photo-restaurant { height: clamp(320px, 45vw, 450px); object-fit: cover; }
+@keyframes flotter { 50% { transform: translateY(-10px); } }
+.entete-page { background: linear-gradient(135deg, #FFF1D6, #FFE0C7); padding: 3rem 0; text-align: center; }
+section { padding: 3.5rem 0; }
+
+.carte { border: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 18px rgba(31,26,23,.08); transition: transform .25s, box-shadow .25s; }
+.carte:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(31,26,23,.14); }
+.carte img.card-img-top { aspect-ratio: 4/3; object-fit: cover; }
+.categorie { text-decoration: none; }
+.badge-niam { background: var(--jaune); color: var(--texte); }
+.prix { font-weight: 800; color: var(--rouge); font-size: 1.15rem; }
+.prix small { font-weight: 400; color: #6c757d; font-size: .75rem; }
+.icone { font-size: 2.2rem; color: var(--orange); }
+.appel { background: var(--orange); color: #fff; border-radius: 24px; padding: 3rem 1.5rem; text-align: center; }
+
+.galerie button { border: 0; padding: 0; background: none; border-radius: 16px; overflow: hidden; width: 100%; }
+.galerie img { width: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform .35s; }
+.galerie button:hover img, .galerie button:focus-visible img { transform: scale(1.1); }
+
+.vignette { width: 90px; height: 70px; object-fit: cover; border-radius: 10px; }
+.quantite { width: 130px; }
+.sous-total { min-width: 110px; text-align: right; }
+.apercu { white-space: pre-wrap; background: #fff; padding: 1rem; border-radius: 10px; }
+.carte-lieu { border-radius: 16px; min-height: 320px; width: 100%; border: 0; background: #FDE4CF; }
+
+.pied { background: var(--texte); color: #f5efe8; }
+.pied a { color: var(--jaune); text-decoration: none; }
+.pied a:hover { text-decoration: underline; }
+.bouton-whatsapp { position: fixed; right: 18px; bottom: 18px; z-index: 1040; width: 58px; height: 58px; border: 0; border-radius: 50%; background: #128C4A; color: #fff; font-size: 1.8rem; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+h1, h2, h3 { color: inherit; }
+.navbar .btn, .navbar .nav-link { white-space: nowrap; }
+@media (min-width: 1200px) and (max-width: 1399.98px) { .navbar .nav-link { font-size: .9rem; padding-inline: .35rem !important; } .navbar .btn-niam { font-size: .9rem; } }

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | NIAM-NIAM</title>
+  <meta name="description" content="Sur place, à emporter, livraison, réservation et événements chez NIAM-NIAM.">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<header id="entete" class="sticky-top"></header>
+<main id="contenu">
+<div class="entete-page"><div class="container"><h1>Nos services</h1><p class="lead mb-0">Choisissez la formule qui vous convient.</p></div></div><section class="container"><div class="row g-4"><div class="col-md-6 col-lg-4"><article class="card carte h-100"><img class="card-img-top" src="assets/images/services/reservation%20table.jpg" alt="Deux personnes installées à une table de restaurant" loading="lazy"><div class="card-body"><i class="bi bi-shop icone" aria-hidden="true"></i><h2 class="h5">Restauration sur place</h2><p>Installez-vous et profitez de notre salle.</p><a class="btn btn-niam btn-sm" href="pages/reservation.html">Réserver</a></div></article></div><div class="col-md-6 col-lg-4"><article class="card carte h-100"><img class="card-img-top" src="assets/images/services/emporter.jpg" alt="Burgers préparés pour une commande à emporter" loading="lazy"><div class="card-body"><i class="bi bi-bag icone" aria-hidden="true"></i><h2 class="h5">Commande à emporter</h2><p>Commandez puis passez récupérer votre repas.</p><a class="btn btn-niam btn-sm" href="pages/menu.html">Commander</a></div></article></div><div class="col-md-6 col-lg-4" data-service="livraison"><article class="card carte h-100"><img class="card-img-top" src="assets/images/services/livraison.jpg" alt="Livreur à scooter avec un sac de commande" loading="lazy"><div class="card-body"><i class="bi bi-bicycle icone" aria-hidden="true"></i><h2 class="h5">Livraison à domicile</h2><p>Faites-vous livrer selon la zone desservie.</p><a class="btn btn-niam btn-sm" href="pages/menu.html">Commander</a></div></article></div><div class="col-md-6 col-lg-4"><article class="card carte h-100"><img class="card-img-top" src="assets/images/services/reserve.jpg" alt="Panneau réservé posé sur une table" loading="lazy"><div class="card-body"><i class="bi bi-calendar-check icone" aria-hidden="true"></i><h2 class="h5">Réservation de tables</h2><p>Réservez à l'avance en famille ou entre amis.</p><a class="btn btn-niam btn-sm" href="pages/reservation.html">Réserver</a></div></article></div><div class="col-md-6 col-lg-4" data-service="evenements"><article class="card carte h-100"><img class="card-img-top" src="assets/images/Party%20all%20night.jpg" alt="Salle de fête animée pour un événement" loading="lazy"><div class="card-body"><i class="bi bi-balloon icone" aria-hidden="true"></i><h2 class="h5">Organisation d'événements</h2><p>Anniversaires et repas de groupe.</p><a class="btn btn-niam btn-sm" href="pages/contact.html">Nous contacter</a></div></article></div></div></section>
+<script>document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("[data-service]").forEach(e=>e.hidden=!CONFIG[e.dataset.service]));</script>
+</main>
+<div id="pied"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data/produits.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/layout.js"></script>
+</body>
+</html>

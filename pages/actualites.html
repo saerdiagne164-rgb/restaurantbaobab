@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actualités et promotions | NIAM-NIAM</title>
+  <meta name="description" content="Nouveautés, menus, promotions et événements de NIAM-NIAM.">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<header id="entete" class="sticky-top"></header>
+<main id="contenu">
+<div class="entete-page"><div class="container"><h1>Actualités</h1><p class="lead mb-0">Nouveautés, promotions et annonces.</p></div></div>
+<section class="container"><div class="row g-4" id="actus"></div></section>
+</main>
+<div id="pied"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data/produits.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/data/actualites.js"></script>
+<script>
+document.getElementById("actus").innerHTML = ACTUALITES.map(a => `<div class="col-md-6"><article class="card carte h-100"><img class="card-img-top" src="${echapper(urlImage(a.image))}" alt="${echapper(a.titre)}" loading="lazy"><div class="card-body"><span class="badge badge-niam">${echapper(a.type)}</span> <time class="small text-secondary" datetime="${a.date}">${dateFr(a.date)}</time><h2 class="h4 mt-2">${echapper(a.titre)}</h2><p>${echapper(a.description)}</p></div></article></div>`).join("");
+</script>
+</body>
+</html>
